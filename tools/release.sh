@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Builds the signed Typoer APK from ../Typoer-Android, writes public/latest.json, uploads the
-# release to GitHub and pushes public/, which Cloudflare deploys. See README.md.
+# release to GitHub, pushes public/ and deploys it to typoer-packages.spidey.in. See README.md.
 set -euo pipefail
 
 version=${1:?usage: release.sh <version> [--dry-run]}
@@ -62,3 +62,4 @@ fi
 git add public
 git commit -m "Release $version"
 git push
+npx -y wrangler@4 deploy

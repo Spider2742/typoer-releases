@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "apk": {
-    "file": "Typoer-1.0.0.apk",
-    "url": "https://typoer-packages.spidey.in/download/Typoer-1.0.0.apk",
-    "sha256": "45e0bbdccd632fb18a4d9a7bed7c1dd9ee12b2698f5740e95a09172cac0d2a61",
+    "file": "Typoer-1.0.1.apk",
+    "url": "https://typoer-packages.spidey.in/download/Typoer-1.0.1.apk",
+    "sha256": "8e3c964b21b749a2f1077514e3fba8646560c8e2f383d0ae1ff344bf73f2d2f6",
     "size": "4.4 MB"
   }
 }
